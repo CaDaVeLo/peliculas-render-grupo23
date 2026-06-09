@@ -1,9 +1,9 @@
 import express from 'express'
 import fs from 'fs'
 import path from 'path'
-import peliculasRoutes from './routes/peliculas.routes.js'
+import cancionesRoutes from './routes/canciones.routes.js'
 import db from './models/db.js'
-import './models/pelicula.model.js'
+import './models/cancion.model.js'
 import authRoutes from './routes/auth.routes.js'
 
 const port = process.env.PORT || 3000
@@ -32,7 +32,7 @@ app.use(logger)
 app.use(validarApiKey)
 
 app.use('/auth', authRoutes)
-app.use('/peliculas', peliculasRoutes)
+app.use('/canciones', cancionesRoutes)
 
 try {
     await db.authenticate();

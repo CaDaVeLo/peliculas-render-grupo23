@@ -1,7 +1,7 @@
 import { DataTypes } from 'sequelize'
 import db from './db.js'
 
-const Pelicula = db.define('Pelicula', {
+const Cancion = db.define('Cancion', {
     id: {
         type: DataTypes.INTEGER,
         primaryKey: true,
@@ -11,19 +11,18 @@ const Pelicula = db.define('Pelicula', {
         type: DataTypes.STRING,
         allowNull: false
     },
-    director: {
-        type: DataTypes.STRING
-    },
-    year: {
+    duracion: {
         type: DataTypes.INTEGER
+    },
+    artista: {
+        type: DataTypes.STRING
     },
     genero: {
         type: DataTypes.STRING
     },
-    duracion: {
+    popularidad: {
         type: DataTypes.INTEGER
     }
-
 })
 
-export default Pelicula
+export default Cancion
